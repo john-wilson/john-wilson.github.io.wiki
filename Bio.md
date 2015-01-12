@@ -1,4 +1,8 @@
 # John Wilson
+## Contact
+*Email
+*Phone
+
 ## My Bio
 description
 
@@ -6,3 +10,10 @@ description
 
 1.HS
 2.College
+
+## Experience
+
+A
+B
+
+
